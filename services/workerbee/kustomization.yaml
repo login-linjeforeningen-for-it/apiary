@@ -22,7 +22,7 @@ configMapGenerator:
       - DB_PORT=5432
       - S3_URL=https://s3.de.io.cloud.ovh.net
       - S3_REGION=de
-      - S3_BUCKET=tekkom-beehive
+      - S3_BUCKET=tekkom-cdn
       - S3_PATH_STYLE=false
       - ALLOWED_PROTECTED_REQUESTS=25
 
