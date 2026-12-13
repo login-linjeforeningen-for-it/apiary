@@ -26,7 +26,7 @@ metadata:
 spec:
   retentionPolicy: 30d
   configuration:
-    destinationPath: s3://tekkom-backup
+    destinationPath: s3://tekkom-backup-apiary/cnpg
     endpointURL: https://s3.de.io.cloud.ovh.net
     s3Credentials:
       accessKeyId:
