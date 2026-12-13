@@ -53,4 +53,4 @@ images:
   - name: ghcr.io/login-linjeforeningen-for-it/dronebee
     newTag: sha-dcf07b5
   - name: ghcr.io/login-linjeforeningen-for-it/dronebee/api
-    newTag: sha-dcf07b5
+    newTag: sha-be6bb76

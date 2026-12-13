@@ -19,10 +19,10 @@ configMapGenerator:
       - WORKERBEE_API_URL=https://workerbee.login.no/api/v2
       - BEEKEEPER_API_URL=https://beekeeper.login.no/api
       - BEEKEEPER_WSS_API_URL=wss://beekeeper.login.no/api
-      - CDN_URL=https://tekkom-beehive.s3.de.io.cloud.ovh.net
+      - CDN_URL=https://cdn.login.no
       - NEXT_PUBLIC_FORMS_API_URL=https://forms-api.login.no
       - NEXT_PUBLIC_BEEKEEPER_API_URL=https://beekeeper.login.no/api
 
 images:
   - name: ghcr.io/login-linjeforeningen-for-it/queenbee
-    newTag: sha-2365ab4
+    newTag: sha-5a11670
