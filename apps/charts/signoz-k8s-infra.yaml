@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://charts.signoz.io
     chart: k8s-infra
-    targetRevision: 0.17.1
+    targetRevision: 0.18.0
     helm:
       releaseName: k8s-infra
       valuesObject:
@@ -18,6 +18,8 @@ spec:
         otelCollectorEndpoint: http://signoz-otel-collector.signoz.svc.cluster.local:4318
         otelInsecure: true
         otelAgent:
+          image:
+            tag: 0.167.0
           ports:
             otlp:
               hostPort: ""
@@ -27,6 +29,9 @@ spec:
               hostPort: ""
             health-check:
               hostPort: ""
+        otelDeployment:
+          image:
+            tag: 0.167.0
   destination:
     server: https://kubernetes.default.svc
     namespace: signoz
