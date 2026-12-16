@@ -2,7 +2,7 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: argocd
 resources:
-  - https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.3/manifests/install.yaml
+  - https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.7/manifests/install.yaml
   - namespace.yaml
   - ingress.yaml
   - middleware.yaml
@@ -33,3 +33,10 @@ patches:
               - namespaceSelector:
                   matchLabels:
                     kubernetes.io/metadata.name: traefik
+  - target:
+      name: argocd-dex-server.*
+    patch: |-
+      $patch: delete
+      kind: Any
+      metadata:
+        name: any
