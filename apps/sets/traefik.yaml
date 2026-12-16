@@ -86,6 +86,9 @@ spec:
                 spec:
                   headers:
                     stsSeconds: 31536000
+                    contentTypeNosniff: true
+                    customFrameOptionsValue: SAMEORIGIN
+                    referrerPolicy: strict-origin-when-cross-origin
             resources:
               requests:
                 cpu: 50m
