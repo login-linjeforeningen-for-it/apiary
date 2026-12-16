@@ -30,17 +30,7 @@ spec:
                 <metric_log remove="1"/>
               </clickhouse>
         zookeeper:
-          enabled: true
-          image:
-            tag: 3.7.2
-          persistence:
-            size: 5Gi
-          resources:
-            requests:
-              cpu: 100m
-              memory: 512Mi
-            limits:
-              memory: 2Gi
+          enabled: false
         keeper:
           enabled: true
           persistence:
