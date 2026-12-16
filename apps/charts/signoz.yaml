@@ -10,7 +10,7 @@ spec:
   source:
     repoURL: https://charts.signoz.io
     chart: signoz
-    targetRevision: 1.1.0
+    targetRevision: 1.1.1
     helm:
       valuesObject:
         global:
@@ -28,6 +28,29 @@ spec:
             config.d/metric_log.xml: |
               <clickhouse>
                 <metric_log remove="1"/>
+              </clickhouse>
+            config.d/system_logs.xml: |
+              <clickhouse>
+                <zookeeper_log remove="1"/>
+                <aggregated_zookeeper_log remove="1"/>
+                <query_log replace="1">
+                  <database>system</database>
+                  <table>query_log</table>
+                  <engine>Engine = MergeTree PARTITION BY event_date ORDER BY event_time TTL event_date + interval 7 day</engine>
+                  <flush_interval_milliseconds>7500</flush_interval_milliseconds>
+                </query_log>
+                <part_log replace="1">
+                  <database>system</database>
+                  <table>part_log</table>
+                  <engine>Engine = MergeTree PARTITION BY event_date ORDER BY event_time TTL event_date + interval 7 day</engine>
+                  <flush_interval_milliseconds>7500</flush_interval_milliseconds>
+                </part_log>
+                <asynchronous_metric_log replace="1">
+                  <database>system</database>
+                  <table>asynchronous_metric_log</table>
+                  <engine>Engine = MergeTree PARTITION BY event_date ORDER BY event_time TTL event_date + interval 7 day</engine>
+                  <flush_interval_milliseconds>7500</flush_interval_milliseconds>
+                </asynchronous_metric_log>
               </clickhouse>
         zookeeper:
           enabled: false
