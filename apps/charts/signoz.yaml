@@ -42,7 +42,15 @@ spec:
             limits:
               memory: 2Gi
         keeper:
-          enabled: false
+          enabled: true
+          persistence:
+            size: 5Gi
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              memory: 1Gi
         signoz:
           ingress:
             enabled: true
