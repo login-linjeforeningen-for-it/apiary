@@ -25,4 +25,4 @@ configMapGenerator:
 
 images:
   - name: ghcr.io/login-linjeforeningen-for-it/queenbee
-    newTag: sha-58365d0
+    newTag: sha-cfe941e
