@@ -28,4 +28,4 @@ configMapGenerator:
 
 images:
   - name: ghcr.io/login-linjeforeningen-for-it/workerbee
-    newTag: sha-d9c6d47
+    newTag: sha-18f5526
