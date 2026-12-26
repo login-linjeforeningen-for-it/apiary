@@ -27,6 +27,6 @@ configMapGenerator:
 
 images:
   - name: ghcr.io/login-linjeforeningen-for-it/studentbee/frontend
-    newTag: sha-9491fea
+    newTag: sha-fb125cf
   - name: ghcr.io/login-linjeforeningen-for-it/studentbee/api
-    newTag: sha-9491fea
+    newTag: sha-fb125cf
