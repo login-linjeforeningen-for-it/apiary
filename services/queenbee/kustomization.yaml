@@ -17,11 +17,9 @@ configMapGenerator:
       - TZ=Europe/Oslo
       - AUTHENTIK_URL=https://authentik.login.no
       - WORKERBEE_API_URL=https://workerbee.login.no/api/v2
-      - BEEKEEPER_API_URL=https://beekeeper.login.no/api
-      - BEEKEEPER_WSS_API_URL=wss://beekeeper.login.no/api
+      - PLATFORM_API_URL=http://beekeeper.beekeeper.svc.cluster.local:8080/api/platform
       - CDN_URL=https://cdn.login.no
       - NEXT_PUBLIC_FORMS_API_URL=https://forms-api.login.no
-      - NEXT_PUBLIC_BEEKEEPER_API_URL=https://beekeeper.login.no/api
 
 images:
   - name: ghcr.io/login-linjeforeningen-for-it/queenbee

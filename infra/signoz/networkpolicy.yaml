@@ -12,3 +12,12 @@ spec:
         - namespaceSelector:
             matchLabels:
               kubernetes.io/metadata.name: traefik
+    - from:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: beekeeper
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: beekeeper
+      ports:
+        - port: 8080
