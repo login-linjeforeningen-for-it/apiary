@@ -26,4 +26,4 @@ configMapGenerator:
 
 images:
   - name: ghcr.io/login-linjeforeningen-for-it/beekeeper/api
-    newTag: sha-5072aa6
+    newTag: sha-bffd159
