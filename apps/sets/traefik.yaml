@@ -78,6 +78,9 @@ spec:
             accessLog:
               enabled: true
               format: json
+              fields:
+                queryParameters:
+                  defaultMode: drop
             extraObjects:
               - apiVersion: traefik.io/v1alpha1
                 kind: Middleware
