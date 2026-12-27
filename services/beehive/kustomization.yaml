@@ -14,8 +14,7 @@ commonLabels:
 configMapGenerator:
   - name: beehive-env
     literals:
-      - BEEKEEPER_API_URL=https://beekeeper.login.no/api
-      - NEXT_PUBLIC_BEEKEEPER_WSS_URL=wss://beekeeper.login.no/api
+      - BEEKEEPER_API_URL=http://beekeeper.beekeeper.svc.cluster.local:8080/api
       - NEXT_PUBLIC_API_URL=https://workerbee.login.no/api/v2
       - AUTHENTIK_URL=https://authentik.login.no
       - NEXT_PUBLIC_CDN_URL=https://cdn.login.no
