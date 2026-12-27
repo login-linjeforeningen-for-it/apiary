@@ -21,13 +21,8 @@ configMapGenerator:
       - LOG_LEVEL=info
       - BASE_URL=https://authentik.login.no
       - SIGNOZ_URL=http://signoz.signoz.svc.cluster.local:8080
-      - PROXMOX_URL=https://10.10.0.12:8006
-      - PROXMOX_CA=/etc/beekeeper/pve-root-ca.crt
       - KUBERNETES_URL=https://kubernetes.default.svc
       - KUBERNETES_CA=/var/run/secrets/kubernetes.io/serviceaccount/ca.crt
-  - name: beekeeper-ca
-    files:
-      - pve-root-ca.crt
 
 images:
   - name: ghcr.io/login-linjeforeningen-for-it/beekeeper/api

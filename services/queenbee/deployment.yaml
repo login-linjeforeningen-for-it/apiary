@@ -39,8 +39,8 @@ spec:
           securityContext:
             allowPrivilegeEscalation: false
             runAsNonRoot: true
-            runAsUser: 100
-            runAsGroup: 101
+            runAsUser: 101
+            runAsGroup: 102
             capabilities:
               drop: ["ALL"]
             seccompProfile:
