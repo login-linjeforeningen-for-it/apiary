@@ -24,10 +24,6 @@ spec:
                 name: beekeeper-env
             - secretRef:
                 name: beekeeper
-          volumeMounts:
-            - name: ca
-              mountPath: /etc/beekeeper
-              readOnly: true
           resources:
             requests:
               cpu: 100m
@@ -56,7 +52,3 @@ spec:
               drop: ["ALL"]
             seccompProfile:
               type: RuntimeDefault
-      volumes:
-        - name: ca
-          configMap:
-            name: beekeeper-ca
