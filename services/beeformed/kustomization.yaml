@@ -32,6 +32,6 @@ configMapGenerator:
 
 images:
   - name: ghcr.io/login-linjeforeningen-for-it/beeformed/frontend
-    newTag: sha-19dca36
+    newTag: sha-61d90cb
   - name: ghcr.io/login-linjeforeningen-for-it/beeformed/api
-    newTag: sha-19dca36
+    newTag: sha-61d90cb
