@@ -21,6 +21,9 @@ spec:
           accessGlobalSecretsAndServiceAccount: false
         trivy:
           severity: HIGH,CRITICAL
+          configFile:
+            cache:
+              backend: memory
         resources:
           requests:
             cpu: 25m
