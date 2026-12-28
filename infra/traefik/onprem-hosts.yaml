@@ -1,0 +1,28 @@
+apiVersion: traefik.io/v1alpha1
+kind: TLSOption
+metadata:
+  name: onprem-hosts
+  namespace: traefik
+spec:
+  minVersion: VersionTLS12
+---
+apiVersion: traefik.io/v1alpha1
+kind: IngressRoute
+metadata:
+  name: onprem-hosts
+  namespace: traefik
+  annotations:
+    kubernetes.io/ingress.class: internal
+spec:
+  entryPoints:
+    - websecure
+  routes:
+    - kind: Rule
+      match: Host(`onprem.login.no`) || Host(`pve.login.no`) || Host(`truenas.login.no`) || Host(`idrac1.login.no`) || Host(`idrac2.login.no`) || Host(`idrac3.login.no`) || Host(`wazuh.login.no`) || Host(`pelican.login.no`) || Host(`wings.login.no`) || Host(`usb.login.no`)
+      services:
+        - kind: TraefikService
+          name: noop@internal
+  tls:
+    options:
+      name: onprem-hosts
+      namespace: traefik
