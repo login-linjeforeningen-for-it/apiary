@@ -22,4 +22,4 @@ configMapGenerator:
 
 images:
   - name: ghcr.io/login-linjeforeningen-for-it/beehive
-    newTag: sha-b2bd64d
+    newTag: sha-c9339d8
