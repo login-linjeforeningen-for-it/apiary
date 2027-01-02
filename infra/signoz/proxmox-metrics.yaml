@@ -8,7 +8,7 @@ metadata:
 spec:
   type: LoadBalancer
   externalTrafficPolicy: Local
-  loadBalancerSourceRanges: [10.10.0.11/32, 10.10.0.12/32, 10.10.0.21/32, 10.10.0.30/32, 10.10.0.130/32, 10.10.0.171/32, 10.30.0.10/32, 10.30.0.30/32]
+  loadBalancerSourceRanges: [10.10.0.11/32, 10.10.0.12/32, 10.10.0.21/32, 10.10.0.30/32, 10.10.0.130/32, 10.10.0.171/32, 10.10.0.178/32, 10.30.0.10/32, 10.30.0.30/32]
   selector:
     app.kubernetes.io/name: signoz
     app.kubernetes.io/instance: signoz
@@ -42,6 +42,8 @@ spec:
             cidr: 10.10.0.130/32
         - ipBlock:
             cidr: 10.10.0.171/32
+        - ipBlock:
+            cidr: 10.10.0.178/32
         - ipBlock:
             cidr: 10.30.0.10/32
         - ipBlock:
