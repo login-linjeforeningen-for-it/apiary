@@ -51,6 +51,6 @@ configMapGenerator:
 
 images:
   - name: ghcr.io/login-linjeforeningen-for-it/dronebee
-    newTag: sha-609e720
+    newTag: sha-e8f8ee5
   - name: ghcr.io/login-linjeforeningen-for-it/dronebee/api
-    newTag: sha-609e720
+    newTag: sha-e8f8ee5
