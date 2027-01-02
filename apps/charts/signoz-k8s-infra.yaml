@@ -29,9 +29,15 @@ spec:
               hostPort: ""
             health-check:
               hostPort: ""
+          resources:
+            limits:
+              memory: 512Mi
         otelDeployment:
           image:
             tag: 0.167.0
+          resources:
+            limits:
+              memory: 1Gi
   destination:
     server: https://kubernetes.default.svc
     namespace: signoz
